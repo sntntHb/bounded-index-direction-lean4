@@ -1,5 +1,8 @@
 # FORM-20199: Resolution of Problems 8 and 9 of Bandura & Skaskiv (2015)
 
+[![unsolved-science PR #4891](https://img.shields.io/badge/unsolved--science-PR%20%234891-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4891)
+[![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](BanduraSkaskiv2015.lean)
+
 Complete affirmative resolution and machine-checked Lean 4 formalization of **Problem 8** (p. 106) and **Problem 9** (p. 107) from:
 
 > A. I. Bandura, O. B. Skaskiv, *Open problems for entire functions of bounded index in direction*, Matematychni Studii **43** (2015), no. 1, 103–109. DOI: `10.15330/ms.43.1.103-109`.
