@@ -1,0 +1,16 @@
+{
+  "title": "FORM-20199: Resolution of Problems 8 and 9 of Bandura & Skaskiv (2015)",
+  "description": "Lean 4 (v4.36.0) affirmative resolution of Bandura & Skaskiv (Mat. Stud. 2015) Problems 8 & 9 on entire functions of bounded L-index in direction",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}

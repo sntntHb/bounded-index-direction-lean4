@@ -2,6 +2,7 @@
 
 [![unsolved-science PR #4891](https://img.shields.io/badge/unsolved--science-PR%20%234891-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4891)
 [![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](BanduraSkaskiv2015.lean)
+[![Verify Lean 4](https://github.com/sntntHb/bounded-index-direction-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/bounded-index-direction-lean4/actions/workflows/verify.yml)
 
 Complete affirmative resolution and machine-checked Lean 4 formalization of **Problem 8** (p. 106) and **Problem 9** (p. 107) from:
 
