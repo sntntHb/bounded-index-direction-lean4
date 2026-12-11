@@ -8,3 +8,11 @@ repository-code: "https://github.com/sntntHb/bounded-index-direction-lean4"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-11"
+doi: "10.5281/zenodo.25075949"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25075949"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25075948"
+    description: "Zenodo concept DOI (all versions)"
